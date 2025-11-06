@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "binaryfun"
+version = "1.0.0"
+description = "A rich, colorful, and fun binary converter for your terminal — with auto-detect, emoji, and confetti! 🎉"
+readme = "README.md"
+authors = [
+    {name = "Ayman", email = "naghiayman@.com"},
+]
+license = {text = "MIT"}
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Education",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: English",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Utilities",
+]
+keywords = ["binary", "converter", "cli", "rich", "terminal", "fun"]
+dependencies = [
+    "rich>=13.0.0",
+    "pyperclip>=1.8.0; python_version >= '3.6'",
+]
+requires-python = ">=3.8"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "black>=23.0",
+    "isort>=5.12",
+]
+
+[project.urls]
+Homepage = "https://github.com/your-username/binary-fun"
+Repository = "https://github.com/your-username/binary-fun"
+Issues = "https://github.com/your-username/binary-fun/issues"
+
+[project.scripts]
+binaryfun = "binaryfun.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["binaryfun*"]
